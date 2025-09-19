@@ -1,0 +1,120 @@
+.navbar-brand{
+    height: 150px;
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f8f9fa;
+        color: #343a40;
+        margin: 0;
+        padding: 0;
+        background-image: url("https://avatars.mds.yandex.net/i?id=0c7ad46e5d4fb79136b097d0bac7bbaa_l-10025687-images-thumbs&n=13"); /* Укажите путь к вашему фоновому изображению */
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-attachment: fixed; /* Фиксирует фон при прокрутке */
+    }
+
+    a {
+        color: #007bff;
+        text-decoration: none;
+    }
+
+    a:hover {
+        color: #0056b3;
+        text-decoration: underline;
+    }
+
+    /* Стили хедера */
+    header.bg-light {
+        background-color: rgba(255, 255, 255, 0.8) !important; /* Полупрозрачный фон для хедера */
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    .navbar-brand img {
+        max-width: 200px;
+        height: auto;
+    }
+
+    /* Стили основной части (main) */
+    main.container {
+        background-color: rgba(255, 255, 255, 0.7); /* Полупрозрачный фон для контента */
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Стили карточек недвижимости */
+    .property-card {
+        border: 1px solid #ccc;
+        margin-bottom: 20px;
+        padding: 15px;
+        border-radius: 8px;
+        background-color: #fff;
+        transition: transform 0.2s ease-in-out; /* Добавляем плавную анимацию */
+    }
+
+    .property-card:hover {
+        transform: scale(1.05); /* Увеличиваем карточку при наведении */
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Усиливаем тень при наведении */
+    }
+
+    .property-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 5px;
+        margin-bottom: 10px;
+    }
+
+    .property-card h3 {
+        font-size: 1.25rem;
+        margin-bottom: 5px;
+    }
+
+    .property-card p {
+        font-size: 1rem;
+        color: #6c757d;
+    }
+
+    .property-card .btn {
+        margin-top: 10px;
+    }
+
+    /* Стили футера */
+    footer.bg-light {
+        background-color: rgba(255, 255, 255, 0.8) !important; /* Полупрозрачный фон для футера */
+        padding: 15px;
+        text-align: center;
+        border-top: 1px solid #dee2e6;
+    }
+
+    /* Дополнительные стили для кнопок */
+    .btn-primary {
+        background-color: #007bff;
+        border-color: #007bff;
+    }
+
+    .btn-primary:hover {
+        background-color: #0056b3;
+        border-color: #0056b3;
+    }
+
+    .btn-success {
+        background-color: #28a745;
+        border-color: #28a745;
+    }
+
+    .btn-success:hover {
+        background-color: #1e7e34;
+        border-color: #1e7e34;
+    }
+
+    /* Адаптивные стили (медиа-запросы) */
+    @media (max-width: 768px) {
+        .property-card {
+            margin-bottom: 15px;
+        }
+
+        .property-card img {
+            height: 150px;
+        }
+    }
+}
